@@ -20,3 +20,6 @@ def test_try_login_with_incorrect_credentials_return_true():
 
 #Preguntar cual seria la diferencia y mejora entre tenar try & except dentro del codigo a tener un unit testing
 #es bueno tener ambos implementados?
+
+#Unittest es la que ya viene en python. Todo es orientado a objetos
+#Pytest es mas orientado a funciones, aunque tambien se puede hacer orientado a objetos.
