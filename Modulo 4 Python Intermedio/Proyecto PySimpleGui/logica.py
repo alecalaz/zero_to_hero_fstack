@@ -19,13 +19,18 @@ class Movimiento():
         self.tipo = tipo
 
 
-movimiento1 = Movimiento('Almuerzo', 4500, 'comida', 'gasto')
-movimiento2 = Movimiento("  taxi  ", 4500, "Comida", "gasto")
-print(movimiento1.tipo)
-print(movimiento1.monto)
-print(movimiento1.categoria)
-print(movimiento2.titulo)
-
 class GestorFinanzas():
     def __init__(self):
         self.movimientos = []
+
+    def agregar_movimiento(self, movimiento):
+        self.movimientos.append(movimiento)
+
+gestor = GestorFinanzas()
+movimiento3 = Movimiento('Almuerzo', 4500, 'comida', 'gasto')
+movimiento4 = Movimiento('salario', 850000, 'trabajo', 'ingreso')
+gestor.agregar_movimiento(movimiento3)
+gestor.agregar_movimiento(movimiento4)
+print(len(gestor.movimientos))
+
+print(gestor.movimientos[1].titulo)
