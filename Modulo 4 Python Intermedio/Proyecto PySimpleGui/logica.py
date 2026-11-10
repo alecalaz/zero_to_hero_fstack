@@ -25,3 +25,7 @@ print(movimiento1.tipo)
 print(movimiento1.monto)
 print(movimiento1.categoria)
 print(movimiento2.titulo)
+
+class GestorFinanzas():
+    def __init__(self):
+        self.movimientos = []
