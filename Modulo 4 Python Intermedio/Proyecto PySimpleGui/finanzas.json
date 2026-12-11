@@ -1,0 +1,43 @@
+{
+    "categorias": [
+        {
+            "nombre": "Comida"
+        },
+        {
+            "nombre": "Transporte"
+        },
+        {
+            "nombre": "Salario"
+        }
+    ],
+    "movimientos": [
+        {
+            "titulo": "Almuerzo",
+            "monto": 4500,
+            "categoria": "Comida",
+            "tipo": "gasto",
+            "fecha": "27/11/2026"
+        },
+        {
+            "titulo": "Quincena 1",
+            "monto": 700000.0,
+            "categoria": "Salario",
+            "tipo": "ingreso",
+            "fecha": "01/12/2026"
+        },
+        {
+            "titulo": "uber eats",
+            "monto": 10000.0,
+            "categoria": "Comida",
+            "tipo": "gasto",
+            "fecha": "04/12/2026"
+        },
+        {
+            "titulo": "Uber eats",
+            "monto": 10000.0,
+            "categoria": "Comida",
+            "tipo": "gasto",
+            "fecha": "08/12/2026"
+        }
+    ]
+}
